@@ -24,11 +24,17 @@ Este proyecto es una aplicación web desarrollada con Python y Django, utilizand
 ```bash
 https://github.com/Dstevengmz/Proyecto-Crud-Peliculas-Python-Django
 cd nombre-del-repositorio
-2. Crea un entorno virtual e instálalo:
+```
+
+2. Crea un entorno virtual e instálalo
+```bash
 python -m venv venv
-source venv/bin/activate  # En Windows usa: venv\Scripts\activate
+source venv/bin/activate
+En Windows usa: venv\Scripts\activate
 pip install -r requirements.txt
+```
 3. Configura la base de datos en settings.py
+```bash
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
@@ -39,9 +45,13 @@ DATABASES = {
         'PORT': '3306',
     }
 }
-4. Aplica migraciones
+```
+5. Aplica migraciones
+```bash
 python manage.py makemigrations
 python manage.py migrate
-5. Ejecuta el servidor
+```
+7. Ejecuta el servidor
+```bash
 python manage.py runserver
 ```
